@@ -6,6 +6,9 @@ This document introduces best practices for integrating the **Airbridge Expo SDK
 **v4-mmp-plan-example**
 - This guide introduces best practices for integrating **Airbridge Expo SDK v4** in the Airbridge **MMP Plan** environment.
 
+**v2-mmp-plan-example**
+- This guide introduces best practices for integrating **Airbridge Expo SDK v2** in the Airbridge **MMP Plan** environment.
+
 **v4-deeplink-plan-example**
 - This guide introduces best practices for integrating **Airbridge Expo SDK v4** in the Airbridge **Deeplink Plan** environment.
 

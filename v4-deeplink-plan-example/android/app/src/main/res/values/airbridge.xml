@@ -1,7 +1,0 @@
-<root>
-  <string name="co_ab180_airbridge_expo_appname">exabr</string>
-  <string name="co_ab180_airbridge_expo_apptoken">c3b61a44d8f74811b2f63857cfcd3a7f</string>
-  <string-array name="co_ab180_airbridge_custom_domains"/>
-  <string-array name="co_ab180_airbridge_lifecycle_integration_name"/>
-  <string-array name="co_ab180_airbridge_lifecycle_integration_source"/>
-</root>
